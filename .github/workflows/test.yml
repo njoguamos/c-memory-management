@@ -14,8 +14,11 @@ jobs:
         with:
           submodules: recursive
 
-      - name: Compile tests
-        run: gcc -std=c99 -o test main_test.c munit/munit.c
+      - name: Configure
+        run: cmake -S . -B build
 
-      - name: Run tests
-        run: ./test
+      - name: Build all exercises
+        run: cmake --build build
+
+      - name: Run all exercises via CTest
+        run: ctest --test-dir build --output-on-failure

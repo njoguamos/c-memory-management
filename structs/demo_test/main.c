@@ -1,5 +1,5 @@
 #include <stdio.h>
-#include "./munit/munit.h"
+#include "munit.h"
 
 int add(int a, int b){
     return a + b;

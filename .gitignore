@@ -1,3 +1,5 @@
 .idea
 main
 test
+cmake-build-debug
+build
